@@ -1,0 +1,3 @@
+Este es solamente un archivo de texto cualquiera
+que se encuentra dividido en varias lineas
+para su mejor comprension
